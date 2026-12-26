@@ -6,7 +6,7 @@ const story = {
     bg: "linear-gradient(180deg, #10141d 0%, #1c222d 60%, #0d0f14 100%)",
     bgImage: "",
     sprite: "",
-    speaker: "Narator",
+    speaker: "Kamu",
     text: "Malam ini sendu, persis seperti suasana hatiku, benar? Aku sedang gundah namun malam ini sahabatku berulang tahun, aku menyayanginya, aku menyukai nya.",
     next: "scene2"
   },
@@ -15,15 +15,15 @@ const story = {
     bgImage: "",
     sprite: "",
     speaker: "Yansa",
-    text: "aku tidak percaya... kamu benar-benar datang dan... kue ulang tahun?^^.",
+    text: "aku tidak percaya... kamu benar-benar datang dan... kue ulang tahun?^^",
     next: "scene3"
   },
   scene3: {
     bg: "linear-gradient(180deg, #141922 0%, #232a36 60%, #0f1117 100%)",
     bgImage: "",
     sprite: "",
-    speaker: "Narator",
-    text: "Yansa terlihat gembira malam itu ketika kue ukang tahun kecil yang tadi kubawa ada di tangannya, matanya berbinar, aku tersenyum namun dapat dengan jelas kurasakan logan pisau yang ada di sakuku, malam ini aku akan mengakhiri nya, karena monster ini tak seharusnya ada disini.",
+    speaker: "Kamu",
+    text: "Yansa terlihat gembira malam ini, tatkala kue ulang tahun kecil yang tadi kubawa ada di tangannya, matanya berbinar, aku tersenyum namun dapat dengan jelas kurasakan logam pisau yang ada di sakuku, malam ini aku akan mengakhirinya, karena monster ini tidak seharusnya ada disini.",
     choices: [
       { text: "\"Selamat ulang tahun, Yansa. Kamu... senang?\"", target: "bertanya" },
       { text: "\"Kamu bukan Yansa, kan?\"", target: "curiga" }
@@ -34,7 +34,7 @@ const story = {
     bgImage: "",
     sprite: "",
     speaker: "Yansa",
-    text: "Apakah itu penting? Konsep ulang tahun bagi para manusia, seharusnya kau membawa hadiah untukku.",
+    text: "Tentu saja! Jadi, Mana hadiahku? Konsep ulang tahun bagi para manusia, seharusnya kau juga membawa hadiah untukku malam ini.",
     next: "scene4"
   },
   curiga: {
@@ -42,7 +42,7 @@ const story = {
     bgImage: "",
     sprite: "",
     speaker: "Yansa",
-    text: "Mana hadiahku? Bukankah kita teman, aku tahu kamu menyukai ku— ah maksudku Yansa, kau menyukainya, dan kurasa aku juga menyukai mu^^",
+    text: "Memangnya itu penting? Bukankah kita teman, aku tahu kamu menyukaiku— ah maksudku Yansa, kau menyukainya, dan kurasa aku juga menyukai mu^^",
     next: "scene4"
   },
   scene4: {
@@ -59,7 +59,7 @@ const story = {
     sprite: "",
     speaker: "Sistem",
     text: "— Akhir Demo. Tap untuk kembali ke Home —",
-    next: "home"
+    next:  "
   }
 };
 
